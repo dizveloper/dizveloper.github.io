@@ -1,1 +1,1 @@
-{"/robots.txt/route":"/robots.txt","/page":"/","/_not-found":"/_not-found","/rss/route":"/rss","/blog/[slug]/page":"/blog/[slug]","/sitemap.xml/route":"/sitemap.xml","/blog/page":"/blog","/og/route":"/og"}
+{"/page":"/","/_not-found":"/_not-found","/rss/route":"/rss","/robots.txt/route":"/robots.txt","/blog/page":"/blog","/sitemap.xml/route":"/sitemap.xml","/blog/[slug]/page":"/blog/[slug]","/og/route":"/og"}
